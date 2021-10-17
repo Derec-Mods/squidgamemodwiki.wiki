@@ -1,4 +1,4 @@
-Skoda123, Cab007, MinyToonPlayers
+Skoda123, Cab007, MinyToonPlayers, urso_be
 * Guard Skins
 
 spacekittens4216
@@ -6,3 +6,12 @@ spacekittens4216
 
 EnochRES
 * Structure permissions (Red light green light)
+* Structure help, builder
+* Youtube video maker
+
+HJcnwo
+* Texture help
+
+TRB256
+* Map maker
+* Structure help
