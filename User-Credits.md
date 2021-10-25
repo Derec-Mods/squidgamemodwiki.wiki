@@ -17,4 +17,4 @@ TRB256
 * Structure help
 
 bestgrilz
-* Honeycomb cookie textures
+![](https://i.imgur.com/wK5hyGs.png)
