@@ -17,4 +17,4 @@ TRB256
 * Structure help
 
 bestgrilz
-* Honeycomb Textures
+* [Honeycomb Textures](https://i.imgur.com/wK5hyGs.png)
